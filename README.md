@@ -82,10 +82,11 @@ I am a PhD student and Junior Research Scientist at the Institute of Biotechnolo
 
 **2023**
 
-- [Comparison of bat coronaviruses detected before and during the COVID-19 pandemic in a selected environment in the Central Province of Sri Lanka](https://doi.org/10.4038/sljid.v13i5.8647)<br><sub>T Fernando, <b>BN Iqbal</b>, SMS Cheng, V Dhanasekaran, JSM Peiris, ... · <i>Sri Lankan Journal of Infectious Diseases</i> · 2 citations · open access</sub>
-- [Surveillance of SARS-CoV-2 variants targeting SARS-CoV-2 spike protein mutations associated with variants of concern and variants of interest in the Central Province of Sri Lanka from November 2020 to November 2021](https://doi.org/10.4038/sljid.v13i5.8624)<br><sub><b>BN Iqbal</b>, SRM Shihab, S Arunasalam, SMS Cheng, JSM Peiris, ... · <i>Sri Lankan Journal of Infectious Diseases</i> · 1 citation · open access</sub>
+- [Comparison of bat coronaviruses detected before and during the COVID-19 pandemic in a selected environment in the Central Province of Sri Lanka](https://doi.org/10.4038/sljid.v13i5.8647)<br><sub>T Fernando, <b>BN Iqbal</b>, SMS Cheng, V Dhanasekaran, MJS Peiris, F Noordeen · <i>Sri Lankan Journal of Infectious Diseases</i> · 2 citations · open access</sub>
+- [Surveillance of SARS-CoV-2 variants targeting SARS-CoV-2 spike protein mutations associated with variants of concern and variants of interest in the Central Province of Sri Lanka from November 2020 to November 2021](https://doi.org/10.4038/sljid.v13i5.8624)<br><sub><b>BN Iqbal</b>, SRM Shihab, S Arunasalam, SMS Cheng, MJS Peiris, F Noordeen · <i>Sri Lankan Journal of Infectious Diseases</i> · 1 citation · open access</sub>
 - [Assessing the effectiveness of sample and RNA extract pool testing for the detection of SARS-CoV-2 RNA by real time RT-PCR](https://doi.org/10.4038/sljid.v13i2.8574)<br><sub>MIH Sulthan, SRM Shihab, <b>BN Iqbal</b>, AP Pitawela, F Noordeen · <i>Sri Lankan Journal of Infectious Diseases</i> · open access</sub>
-- [Preliminary identification of coronaviruses in selected locations of Sri Lanka](https://doi.org/10.4038/sljid.v13i5.8626)<br><sub>T Fernando, <b>BN Iqbal</b>, CG Wijesinghe, SMS Cheng, V Dhanasekaran, ... · <i>Sri Lankan Journal of Infectious Diseases</i> · open access</sub>
+- [Comparison of bat coronaviruses detected before and during the COVID-19 pandemic in a selected environment in the Central Province of Sri Lanka](https://doi.org/10.4038/sljid.v13i5.8647)<br><sub>T Fernando, <b>BN Iqbal</b>, SMS Cheng, V Dhanasekaran, MJS Peiris, F Noordeen · <i>Sri Lankan Journal of Infectious Diseases</i> · open access</sub>
+- [Preliminary identification of coronaviruses in selected locations of Sri Lanka](https://doi.org/10.4038/sljid.v13i5.8626)<br><sub>T Fernando, <b>BN Iqbal</b>, C Wijesinghe, SMS Cheng, V Dhanasekaran, MJS Peiris, F Noordeen · <i>Sri Lankan Journal of Infectious Diseases</i> · open access</sub>
 
 **2022**
 
@@ -101,13 +102,12 @@ I am a PhD student and Junior Research Scientist at the Institute of Biotechnolo
 - [Development and validation of a loop mediated isothermal amplification assay to detect severe acute respiratory syndrome corona virus-2](https://doi.org/10.4038/sljid.v11i0.8450)<br><sub><b>BN Iqbal</b>, S Arunasalam, MVM Divarathna, AA Jabeer, T Senaratne, PDNN Sirisena, R Muthugala, F Noordeen · <i>Sri Lankan Journal of Infectious Diseases</i> · open access</sub>
 
 <details>
-<summary><b>Conference presentations (13)</b></summary>
+<summary><b>Conference presentations (12)</b></summary>
 
 - Detection of coronaviruses in both bats and humans in a common environment during the COVID-19 pandemic in the Central Province of Sri lanka<br><sub>FN T Fernando, AMSB Abeykoon, <b>BN Iqbal</b>, SMS Cheng, SMS Dhanasekaran, JSM Peiris · <i>46th Annual Academic Sessions of Kandy Society of Medicine (KSM 2024)</i> · 2024</sub>
 - Detection of coronaviruses in wildlife rodents in the North Central Province, Sri Lanka<br><sub>FN Tharushi Fernando, <b>Bushran N Iqbal</b>, Samuel M.S Cheng, Vijakrishna ... · <i>University of Peradeniya International Research Symposium and Exposition …</i> · 2024</sub>
 - Molecular epidemiology of SARS-CoV-2 infections in the central province of Sri Lanka: An Analysis from November 2020 to March 2022<br><sub><b>FN Bushran N Iqbal</b>, Sibra RM Shihab, Shiyamalee Arunasalam, Aadhil Ahamed ... · <i>46th Annual Academic Sessions of Kandy Society of Medicine (KSM 2024)</i> · 2024</sub>
 - Temporal trends and demographic variations in Varicella Zoster Virus (VZV) seroprevalence across urban and rural communities in Kandy District, Sri Lanka<br><sub>TS Kariyawasam K, <b>Iqbal BN</b>, Tilakaratne N, Noordeen F · <i>Sri Lanka Medical Association,2024</i> · 2024</sub>
-- Comparison of bat coronaviruses detected before and during the COVID-19 pandemic in a selected environment in Sri Lanka<br><sub>JSMP F Noordeen T Fernando, <b>BN Iqbal</b>, SMS Cheng, V Dhanasekaran · <i>33rd European Congress of Clinical Microbiology &amp; Infectious Diseases</i> · 2023</sub>
 - Detection of bat coronaviruses in a botanical gardens in Sri Lankan<br><sub>JSMP F Noordeen T Fernando, <b>BN Iqbal</b>, SMS Cheng, SMS Dhanasekaran · <i>9th International Conference of Sabaragamuwa University of Sri Lanka</i> · 2023</sub>
 - Detection of bat coronaviruses in the North Central and Sabaragamuwa Province, Sri Lanka<br><sub>JSMP F Noordeen T Fernando, C Wijesinghe, <b>BN Iqbal</b>, SMS Cheng, SMS Dhanasekaran · <i>University of Peradeniya International Research Symposium and Exposition …</i> · 2023</sub>
 - Faecal excretion of coronaviruses in bats in a selected location in Sri Lanka<br><sub>JSMP F Noordeen T Fernando, <b>BN Iqbal</b>, SMS Cheng, SMS Dhanasekaran · <i>University of Peradeniya International Research Symposium and Exposition …</i> · 2023</sub>
@@ -123,5 +123,5 @@ I am a PhD student and Junior Research Scientist at the Institute of Biotechnolo
 ---
 
 <!--FOOTER:START-->
-<p align="center"><sub>Refreshed every week by GitHub Actions · metrics from Google Scholar, publication metadata from OpenAlex · last refreshed 23 Nov 2026</sub></p>
+<p align="center"><sub>Refreshed every week by GitHub Actions · metrics from Google Scholar, publication metadata from OpenAlex · last refreshed 30 Nov 2026</sub></p>
 <!--FOOTER:END-->
