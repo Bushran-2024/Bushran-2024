@@ -1,9 +1,9 @@
 {
- "refreshed": "2026-12-21",
+ "refreshed": "2026-12-28",
  "scholar": {
   "metrics": {
-   "citations": 59,
-   "citations_since": 58,
+   "citations": 60,
+   "citations_since": 59,
    "h_index": 3,
    "h_index_since": 3,
    "i10_index": 2,
@@ -11,7 +11,7 @@
    "since_year": 2021
   },
   "graph": {
-   "2021": 1,
+   "2021": 2,
    "2022": 5,
    "2023": 8,
    "2024": 14,
@@ -31,7 +31,7 @@
     "authors": "BN Iqbal, S Arunasalam, MVM Divarathna, A Jabeer, P Sirisena, ...",
     "venue": "Journal of clinical virology plus 2 (3), 100081, 2022",
     "year": 2022,
-    "cited_by": 19
+    "cited_by": 20
    },
    {
     "title": "Relationship between clinical and laboratory features with infecting dengue virus serotypes in a sample of dengue suspected adult patients from 2015-2017 in Sri Lanka",
@@ -216,7 +216,7 @@
     "cited_by": 0
    }
   ],
-  "fetched": "2026-12-21"
+  "fetched": "2026-12-28"
  },
  "openalex": {
   "counts_by_year": {
@@ -876,6 +876,6 @@
     ]
    }
   ],
-  "fetched": "2026-12-21"
+  "fetched": "2026-12-28"
  }
 }

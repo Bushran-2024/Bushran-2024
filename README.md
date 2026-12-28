@@ -90,7 +90,7 @@ I am a PhD student and Junior Research Scientist at the Institute of Biotechnolo
 
 **2022**
 
-- [Diagnostic utility and validation of a newly developed real time loop mediated isothermal amplification method for the detection of SARS CoV-2 infection](https://doi.org/10.1016/j.jcvp.2022.100081)<br><sub><b>BN Iqbal</b>, S Arunasalam, MVM Divarathna, AA Jabeer, PDNN Sirisena, T Senaratne, R Muthugala, F Noordeen · <i>Journal of Clinical Virology Plus</i> · 19 citations · open access</sub>
+- [Diagnostic utility and validation of a newly developed real time loop mediated isothermal amplification method for the detection of SARS CoV-2 infection](https://doi.org/10.1016/j.jcvp.2022.100081)<br><sub><b>BN Iqbal</b>, S Arunasalam, MVM Divarathna, AA Jabeer, PDNN Sirisena, T Senaratne, R Muthugala, F Noordeen · <i>Journal of Clinical Virology Plus</i> · 20 citations · open access</sub>
 - [Relationship between clinical and laboratory features with infecting dengue virus serotypes in a sample of dengue suspected adult patients from 2015-2017 in Sri Lanka](https://doi.org/10.1016/j.jcvp.2022.100112)<br><sub>C Wijesinghe, AA Jabeer, <b>BN Iqbal</b>, F Noordeen · <i>Journal of Clinical Virology Plus</i> · 6 citations · open access</sub>
 - [A pooled testing approach to COVID-19 screening by real time RT-PCR](https://doi.org/10.4038/sljid.v12i0.8560)<br><sub>HIM Sulthan, AP Pitawela, SRM Shihab, <b>BN Iqbal</b>, F Noordeen · <i>Sri Lankan Journal of Infectious Diseases</i> · open access</sub>
 - [Comparison of a rapid antigen test with a point of care rtRT-PCR for the detection of SARS CoV-2](https://doi.org/10.4038/sljid.v12i0.8561)<br><sub>PHJP Punchihewa, <b>BN Iqbal</b>, SRM Shihab, F Noordeen · <i>Sri Lankan Journal of Infectious Diseases</i> · open access</sub>
@@ -123,5 +123,5 @@ I am a PhD student and Junior Research Scientist at the Institute of Biotechnolo
 ---
 
 <!--FOOTER:START-->
-<p align="center"><sub>Refreshed every week by GitHub Actions · metrics from Google Scholar, publication metadata from OpenAlex · last refreshed 21 Dec 2026</sub></p>
+<p align="center"><sub>Refreshed every week by GitHub Actions · metrics from Google Scholar, publication metadata from OpenAlex · last refreshed 28 Dec 2026</sub></p>
 <!--FOOTER:END-->
